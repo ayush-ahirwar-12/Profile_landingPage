@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+body,html{
+    width: 100%;
+    height: 100%;
+}
+main{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    overflow-y: hidden;
+
+}
+#nav{
+    align-items: center;
+    height: 8vh;
+    font-size: 1vw;
+    display: flex;
+    justify-content: space-between;
+    text-transform: uppercase;
+    padding: 0 20px;
+    font-family: arial;
+}
+#nav h3{
+    font-weight: 500;
+}
+#nav-part2{
+    display: flex;
+    gap: 30px;
+
+}
+#center{
+    width: 60%;
+    font-size: 4vw;
+    line-height: 110px;
+    margin-left: 220px;
+}
+#center h1{
+    font-weight: 400;
+    text-transform: uppercase;
+    font-family: arial;
+    position: relative;
+    z-index: 99;
+}
+#center h1:nth-child(1){
+    margin-top: 150px;
+}
+#center h1:nth-child(2){
+    text-align: center;
+    padding-right: 40px;
+}
+#center h1:nth-child(3){
+    text-align: end;
+}
+#bottom{
+    width: 55%;
+    height: 10vh;
+    margin-top: 123px;
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    padding: 0px 20px;
+
+    
+}
+
+#bottom h5{
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 100;
+    font-size: 15px;
+    font-family: arial;
+
+
+}
+#img{
+    width: 200px;
+    height: 250px;
+    position: absolute;
+    left: 50%;
+    top: 35%;
+    transform: translate(-50%,-50%);
+}
+#img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+}
+#img2{
+    rotate: 7deg;
+}
+#img1{
+    rotate: 15deg;
+}
+
+
+
+
